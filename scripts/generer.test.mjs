@@ -41,3 +41,8 @@ test('texte échappé et coupé sans perte', () => {
 test('même donnée, même résultat : pas de commit inutile', () => {
   assert.deepEqual(construire(donnees, new Date('2026-12-02T12:00:00Z')), fichiers);
 });
+
+test('un dépôt sans langage reconnu ne bloque pas la génération', () => {
+  const vides = Object.fromEntries(Object.keys(donnees).map((n) => [n, { ...depot, langages: [] }]));
+  assert.match(controler(construire(vides))[`assets/${AUTRES[0].depot}.svg`], />—</);
+});

@@ -20,7 +20,7 @@
 <a href="https://github.com/djibril1212/tp-livraisons"><picture><source media="(max-width: 600px)" srcset="assets/tp-livraisons-mobile.svg"><img src="assets/tp-livraisons.svg" alt="tp-livraisons : Charger un camion de façon optimale : sac à dos 0/1 en C, comparé à la force brute." width="840"></picture></a>
 <a href="https://github.com/djibril1212/TP-Structures-de-donnees"><picture><source media="(max-width: 600px)" srcset="assets/TP-Structures-de-donnees-mobile.svg"><img src="assets/TP-Structures-de-donnees.svg" alt="TP-Structures-de-donnees : Tableau dynamique, liste chaînée et table de hachage en C, testés et chronométrés." width="840"></picture></a>
 <a href="https://github.com/djibril1212/EasyBooking"><picture><source media="(max-width: 600px)" srcset="assets/EasyBooking-mobile.svg"><img src="assets/EasyBooking.svg" alt="EasyBooking : Réservation de salles de réunion, sans chevauchement. Projet d'école à deux." width="840"></picture></a>
-<a href="https://github.com/ashhart/Orbit/pull/2"><picture><source media="(max-width: 600px)" srcset="assets/contribution-mobile.svg"><img src="assets/contribution.svg" alt="Contribution à Orbit : Déverrouiller son Mac depuis l'iPhone. PR #2 fermée, idée adaptée par l'auteur d'Orbit." width="840"></picture></a>
+<a href="https://github.com/ashhart/Orbit/pull/2"><picture><source media="(max-width: 600px)" srcset="assets/contribution-mobile.svg"><img src="assets/contribution.svg" alt="Contribution à Orbit : Proposition de déverrouillage du Mac depuis l'iPhone. PR #2 fermée. Le mainteneur a repris le réveil de l'écran." width="840"></picture></a>
 </p>
 
 <p align="center"><sub>Page dessinée par <a href="scripts/generer.mjs">un script de ce dépôt</a>, à jour en décembre 2026.</sub></p>

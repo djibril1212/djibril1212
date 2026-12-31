@@ -43,7 +43,7 @@ export const AUTRES = [
 
 export const CONTRIBUTION = {
   titre: 'Contribution à Orbit', lien: 'https://github.com/ashhart/Orbit/pull/2', etiquette: 'Swift',
-  texte: "Déverrouiller son Mac depuis l'iPhone. PR #2 fermée, idée adaptée par l'auteur d'Orbit.",
+  texte: "Proposition de déverrouillage du Mac depuis l'iPhone. PR #2 fermée. Le mainteneur a repris le réveil de l'écran.",
 };
 
 // ---------- Outils ----------
@@ -223,7 +223,7 @@ function carte(c, d) {
 function rangee(a, etiquette, droite, mobile, rang) {
   const l = mobile ? 360 : 840;
   const lignes = couper(a.texte, mobile ? 42 : 96);
-  const h = mobile ? 74 + lignes.length * 20 + 14 : 78;
+  const h = mobile ? 74 + lignes.length * 20 + 14 : 58 + lignes.length * 20;
   const css = `.e{animation:e 4.8s ease-in-out ${rang * 0.6}s infinite}@keyframes e{0%,30%,100%{transform:none}12%{transform:translateY(-5px)}}`;
   const badge = `<g class="e"><rect x="18" y="19" width="40" height="40" rx="10" fill="${COULEURS[etiquette] ?? C.doux}"/>${txt(39, 45, ({ TypeScript: 'TS', Swift: 'Sw' })[etiquette] ?? etiquette, { t: 18, g: 800, c: C.encre, a: 'middle' })}</g>`;
   const corps = mobile
@@ -262,7 +262,7 @@ export function construire(donnees, maintenant = new Date()) {
   double('linkedin', lien);
   double('vedette', (m) => vedette(donnees[VEDETTE.depot], m));
   for (const c of CARTES) f[`assets/${c.depot}.svg`] = carte(c, donnees[c.depot]);
-  AUTRES.forEach((a, i) => double(a.depot, (m) => rangee(a, donnees[a.depot].langages[0].nom, [compteurs(donnees[a.depot]), dateFr(donnees[a.depot].pousse)].filter(Boolean).join('  ·  '), m, i)));
+  AUTRES.forEach((a, i) => double(a.depot, (m) => rangee(a, donnees[a.depot].langages[0]?.nom ?? '—', [compteurs(donnees[a.depot]), dateFr(donnees[a.depot].pousse)].filter(Boolean).join('  ·  '), m, i)));
   double('contribution', (m) => rangee(CONTRIBUTION, CONTRIBUTION.etiquette, 'open source', m, AUTRES.length));
 
   const mois = dateFr(maintenant, { month: 'long', year: 'numeric' });
