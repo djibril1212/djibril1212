@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 84" width="360" height="84" role="img" aria-label="Mon profil LinkedIn">
-<title>Mon profil LinkedIn</title>
-<style>.f{animation:f 2.6s ease-in-out infinite}@keyframes f{0%,60%,100%{transform:none}80%{transform:translate(4px,-4px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.mobile{display:none}}</style>
-<clipPath id="cadre"><rect width="360" height="72" rx="18"/></clipPath>
-<g clip-path="url(#cadre)"><rect width="360" height="72" fill="#121A2B"/><rect x="18" y="16" width="40" height="40" rx="10" fill="#F5B83D"/><text x="38" y="43" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="21" font-weight="800" fill="#121A2B" text-anchor="middle">in</text><text x="74" y="33" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#FBF7EF" text-anchor="start">LinkedIn</text><text x="74" y="54" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#B4BED3" text-anchor="start">linkedin.com/in/djibrilabaltou</text><g class="f"><path d="M322 41l10-10m-8 0h8v8" fill="none" stroke="#FBF7EF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
-<rect x=".75" y=".75" width="358.5" height="70.5" rx="17.3" fill="none" stroke="#2B3754" stroke-width="1.5"/>
-</svg>
