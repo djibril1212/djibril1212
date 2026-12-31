@@ -4,7 +4,7 @@ Hi, I'm Djibril, a software engineer based in Paris, currently an apprentice at 
 
 ## [Vasistas](https://github.com/djibril1212/Vasistas)
 
-Lets the AI agents on my Mac use my iPhone. Here it fills in a shopping list, one command at a time. The red circles are its taps.
+Lets the AI agents on my Mac use my iPhone. Here it fills in a shopping list on a simulator, one command at a time. Red marks where it taps.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/vasistas-phone-dark.svg">
@@ -26,7 +26,7 @@ Placing antennas at the lowest cost, built for a challenge at EFREI. This is my 
 
 ## [Predictive maintenance](https://github.com/djibril1212/projet-m1-efrei-maintenance)
 
-Spotting a machine about to fail from its sensors. Each dot is a vibration reading, red when the model raises the alarm. On this machine, which it had never seen, the first one came 40 hours before the failure.
+Spotting a machine about to fail from its sensors. Each dot is a vibration reading, red when the model raises the alarm. On this machine, which it had never seen, the first alarm came 40 hours before the failure.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/machine-phone-dark.svg">
